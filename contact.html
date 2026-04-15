@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+            font-size: 50px;
+        }
+            body {
+                
+                background-color: #f2f2f2;
+                padding:  150px 50px;
+            }
+        
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            width: 400px;
+            margin:  auto;
+            border: 1px solid;
+        }
+        input[type="text"], input[type="email"], input[type="number"], textarea {
+            width: 100%;
+            padding: 5px;
+            
+            
+            margin-bottom: 15px;
+            
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding:   10px 20px;
+            margin-left: 150px;
+            width: 130px;
+            height: 50px;
+
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        textarea {
+            height: 100px;
+        }
+
+
+        .Quicks-links{
+            display: flex;
+            justify-content: space-around;
+            background-color: black;
+            color: white;
+            width: 1930px;
+            height: 300px;
+            
+            margin-top: 10%;
+            margin-left: -100px;
+        }
+        a{
+            color: white;
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+            color: #bebcbc;
+        }
+    </style>
+        
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <div class ="container">
+        <form action="/submit-contact" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" placeholder="Enter your name"><br>
+<br>
+            <label for="email">Email:</label><br>
+            <input type="email" placeholder="Enter your Email"><br><br> 
+<br>
+            <label for="Number">Number:</label><br>
+            <input type="number" placeholder="Enter your number " ><br><br>
+<br>
+            <label for="message">Message:</label><br>
+            <textarea placeholder="Enter your message"></textarea><br><br>
+<br>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+     <div class="Quicks-links">
+            <footer>
+                <br><bold>Quick Links:</bold><br>
+                <br><a href="#">Home</a><br>
+                <br><a href="#">Inventory</a><br>
+                <br><a href="#">New Cars</a><br>
+                <br><a href="#">Used Cars</a><br>
+            </footer>
+            <div class="company-info">
+                <br>Company Information:<br>
+                <br><a href="#">About Us</a><br>
+                <br><a href="#">Careers</a><br>
+                <br><a href="#">Blog</a><br>
+                <br><a href="#">Contact Us</a><br>
+            </div>
+                <div class="customer-support">
+                <br>Custumer Support:<br>
+                <br><a href="#">FAQ</a><br>
+                <br><a href="#">Delivery Info</a><br>
+                <br><a href="#">Privacy Policy</a><br>
+                <br><a href="#">Terms & Conditions</a><br>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>
